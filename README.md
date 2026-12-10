@@ -174,4 +174,4 @@ python -B tools/check_archive.py releases/吾日三省吾身_think3_1.3.2.zip
 - [原始包来源](upstream/PROVENANCE.md)
 - 图标文件：[可编辑 SVG](skills/think3/assets/think3.svg) · [1024 像素 PNG](skills/think3/assets/think3.png)
 
-原始提供包未声明作者或许可证；本仓库保留来源，不代为授予额外开源许可。
+本仓库作者编写的内容依 [MIT 许可证](LICENSE) 授权；`upstream/` 中的原始提供包及其原样内容不在授权范围内，详见[授权范围说明](NOTICE.md)。
