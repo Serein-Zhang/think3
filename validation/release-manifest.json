@@ -1,5 +1,5 @@
 {
-  "version": "1.3.2",
+  "version": "1.4.0",
   "checks": "passed",
   "runtime_files": 9,
   "allow_implicit_invocation": true,
@@ -21,10 +21,6 @@
   "links": [
     {
       "source": "SKILL.md",
-      "target": "references/version-history.md"
-    },
-    {
-      "source": "SKILL.md",
       "target": "references/expression.md"
     },
     {
@@ -34,6 +30,10 @@
     {
       "source": "SKILL.md",
       "target": "references/tracker.md"
+    },
+    {
+      "source": "SKILL.md",
+      "target": "references/version-history.md"
     },
     {
       "source": "references/expression.md",
@@ -49,18 +49,18 @@
     }
   ],
   "upstream_sha256": "e21078de9c246b36fc4767aba10a43dc79963090ee85eb71a838920bdef4530a",
-  "entrypoint_bytes": 8803,
+  "entrypoint_bytes": 4993,
   "original_entrypoint_bytes": 6654,
   "files": [
     {
       "path": "SKILL.md",
-      "bytes": 8803,
-      "sha256": "1791d5bfec46706f67f102e297513e89dcfe2481ffdd6b58da816b2cb257a3ea"
+      "bytes": 4993,
+      "sha256": "2b0b1ea8d6b20fdb52c60970eeb174dabbce61264a8c9475e146e898e77c1ca8"
     },
     {
       "path": "agents/openai.yaml",
-      "bytes": 512,
-      "sha256": "937b16d7301118653a959f38b2b8f9b8d0588ca64cb1529bc34d918d2ea84f18"
+      "bytes": 403,
+      "sha256": "49941f531463deb9a96dced555625e17cd00d93a96d29bca8cff85279a19d64c"
     },
     {
       "path": "assets/think3.png",
@@ -79,8 +79,8 @@
     },
     {
       "path": "references/expression.md",
-      "bytes": 3733,
-      "sha256": "9c38f3aa0b71e6634042c2066fcbde1858ae5c82763356c09f6afe42c4ca4a34"
+      "bytes": 2165,
+      "sha256": "4e43914fdbf467270717063c947789465b5a91de5a08fedd17fb701dd4a5c79e"
     },
     {
       "path": "references/tracker.md",
@@ -89,8 +89,8 @@
     },
     {
       "path": "references/version-history.md",
-      "bytes": 6744,
-      "sha256": "514dacbe7199e8c81d7345f0c92106e17ab881c1b5017f52b2a7c59a25dc0b7c"
+      "bytes": 7304,
+      "sha256": "9b0c11a1f9e4548dd3300095f5e09a91ba6227431f29ff7c40a3bf4abb7a5993"
     },
     {
       "path": "scripts/tracker.py",
@@ -99,9 +99,9 @@
     }
   ],
   "archive": {
-    "path": "releases/吾日三省吾身_think3_1.3.2.zip",
-    "bytes": 70223,
-    "sha256": "a8cc8108eb859c20681a7281cc8770aa6aae8a74c3c50fc7f7bef08b3f8d863b",
+    "path": "releases/吾日三省吾身_think3_1.4.0.zip",
+    "bytes": 68254,
+    "sha256": "2045b4bc3ef6bbf081e865bf73d88dc39a6479db9c77cfb6db919ae70f37543f",
     "crc": "passed",
     "roundtrip": "passed",
     "reproducible": true

@@ -6,9 +6,13 @@
 
 <p align="center"><strong>事情交给 AI 了，怎么还得你一直当监工？</strong></p>
 
-think3 是给 **各大智能体用的复盘与纠偏 Skill**。它把一套按需自查的规则交给智能体：**回看你的交代，核对手中的证据，把该改的落实到接下来的做法。** 目标是让反复提醒、追问和收拾返工这几件事，少一点落在你身上。
+在一个已经有上下文的任务里，单独发一句 **`$think3`**。它会回看你要的结果，挑出眼下最值得重新想的一步。有时候是换条路，有时候是告诉你，已经可以交付了。
 
-要求已经纠正过，AI 又按旧理解做了。它说“大功告成”，你一打开，问题还在。上次的复盘写得很认真，这次的错误也很眼熟。
+> 你准备再花两小时重绘展会菜单的图标。三部手机扫过码，都要先登录员工账号。
+>
+> **think3**　图标先放放。访客现在看不到菜单。先换成访客能打开的链接，再用没登录的手机扫现场那张码。
+
+这是一个合成示例。你也可以直接问“这工具我都懒得点开，还值得再改吗？”有现成输入时，think3 会试着绕开工具，先给你看能否更简单地得到同样的结果。
 
 <p align="center">
   <a href="https://github.com/Serein-Zhang/think3/releases/latest"><strong>下载 ZIP</strong></a>
@@ -22,7 +26,7 @@ think3 是给 **各大智能体用的复盘与纠偏 Skill**。它把一套按�
 
 ## 安装
 
-**两种方式，选你顺手的。安装这件事，也交给智能体。** 当前版本 **1.3.2**。
+**两种方式，选你顺手的。安装这件事，也交给智能体。** 当前版本 **1.4.0**。
 
 ### ① 下载 ZIP，直接扔给 Codex
 
@@ -54,8 +58,10 @@ https://github.com/Serein-Zhang/think3
 安装后，在支持 `$think3` 调用的宿主里试一句：
 
 ```text
-$think3 简短核对：当前证据足以支持刚才的交付结论吗？
+$think3
 ```
+
+不用背口令。只想听判断，可以说“先别改”。想看完整过程，可以说“系统复盘这次返工”。已经授权修复时，它会沿着实际出错的路径继续处理，检查原问题和正常情况。
 
 ## 把「下次注意」落到下一步
 
@@ -99,7 +105,7 @@ think3 借这个意思，为 AI 协作做了现代改写：**省所托，让交�
 
 ## 效果，凭什么相信
 
-仓库保留了历史版本之间的合成行为对照、逐例输出和判据。**目前还没有完成“不装 Skill／简短提示／think3”的完整任务对照，因此尚不能承诺减少多少返工或节省多少时间。** 如果现有代理和项目流程已经稳定做到这些，额外收益可能很小。
+1.4.0 开发时，我们让旧版、候选版和一句简短提示分别处理同一个漏行问题。三组都修好了实际生成脚本，也都通过了额外输入检查。[这次试用](validation/REPORT.md)没有显示出候选版在修复结果上的优势。**目前还没有完成“不装 Skill／简短提示／think3”的完整任务对照，因此尚不能承诺减少多少返工或节省多少时间。** 如果现有代理和项目流程已经稳定做到这些，额外收益可能很小。
 
 试用时，先看你是否少纠正了一次、同类错误是否再次发生、完成声明是否有凭据，再看为此多做了多少检查。评测日期用于追溯版本；总耗时需要结合交付质量和监督成本判断。
 
@@ -108,7 +114,7 @@ think3 借这个意思，为 AI 协作做了现代改写：**省所托，让交�
 <details>
 <summary>展开历史开发评审：选用判断的变化与经验复用的平局</summary>
 
-以下记录来自 2026-11-01 的合成评审，每版各一次文本模拟，情境中的操作没有实际执行。当前 1.3.2 的复盘规则沿用 1.3.1，表中保留实际受评版本。
+以下记录来自 2026-11-01 的合成评审，每版各一次文本模拟，情境中的操作没有实际执行。表中保留当时实际受评的版本。
 
 | 比较项目 | 旧版 | 新版 |
 | --- | --- | --- |
@@ -157,7 +163,7 @@ python -m pip install -r requirements-dev.txt
 python -B -m unittest discover -s tests -v
 python -B tools/build_release.py --check
 python -B tools/build_release.py
-python -B tools/check_archive.py releases/吾日三省吾身_think3_1.3.2.zip
+python -B tools/check_archive.py releases/吾日三省吾身_think3_1.4.0.zip
 ```
 
 构建采用运行文件白名单，并生成哈希清单；真实账本、安装备份、缓存和私人聊天不进入发布包。测试使用隔离的临时数据。结构与 CLI 测试、模型行为模拟、宿主实际触发及真实任务收益分别判断。
@@ -168,7 +174,7 @@ python -B tools/check_archive.py releases/吾日三省吾身_think3_1.3.2.zip
 
 - [维护约定](AGENTS.md)、[持续维护](docs/maintenance.md)、[变更记录](CHANGELOG.md)、[版本与时间来源](docs/version-history.md)
 - [技能入口](skills/think3/SKILL.md)、[宿主配置](skills/think3/agents/openai.yaml)
-- [跨项目复盘](skills/think3/references/cross-project-review.md)、[表达参考](skills/think3/references/expression.md)
+- [跨项目复盘](skills/think3/references/cross-project-review.md)、[对话示例](skills/think3/references/expression.md)
 - [跟踪工具](skills/think3/scripts/tracker.py)、[工具说明](skills/think3/references/tracker.md)、[随包版本记录](skills/think3/references/version-history.md)
 - [测试说明](tests/README.md)、[构建工具](tools/build_release.py)、[归档检查](tools/check_archive.py)、[本次验证](validation/REPORT.md)
 - [原始包来源](upstream/PROVENANCE.md)

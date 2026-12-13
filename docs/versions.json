@@ -317,6 +317,36 @@
       "recovery_imported_at_utc": null,
       "files_verified_against_historical_evidence": false,
       "files_verified_against_release_source": true
+    },
+    {
+      "version": "1.4.0",
+      "filename": "吾日三省吾身_think3_1.4.0.zip",
+      "release_asset_filename": "think3-1.4.0-runtime.zip",
+      "sha256": "2045b4bc3ef6bbf081e865bf73d88dc39a6479db9c77cfb6db919ae70f37543f",
+      "bytes": 68254,
+      "original_archive": true,
+      "historical_archive_sha256": "2045b4bc3ef6bbf081e865bf73d88dc39a6479db9c77cfb6db919ae70f37543f",
+      "files": {
+        "SKILL.md": "2b0b1ea8d6b20fdb52c60970eeb174dabbce61264a8c9475e146e898e77c1ca8",
+        "agents/openai.yaml": "49941f531463deb9a96dced555625e17cd00d93a96d29bca8cff85279a19d64c",
+        "assets/think3.png": "ab7ff9d60ae3d1edb46de27cdd5c2de8a2665fa0143918af1446e67c8a650f90",
+        "assets/think3.svg": "51debd91bb89e3cbf28518a696d6b32839d1bc0d2600fbe80bbd00695be225d4",
+        "references/cross-project-review.md": "dd709b64a5f056c092fe9f095bd94dad1e470e415e7f9059346d06e0a56a458b",
+        "references/expression.md": "4e43914fdbf467270717063c947789465b5a91de5a08fedd17fb701dd4a5c79e",
+        "references/tracker.md": "54ee672ce9e60fad201e752fd32ec5fe14e07f4e1fe51ed7c3719a780c8449b7",
+        "references/version-history.md": "9b0c11a1f9e4548dd3300095f5e09a91ba6227431f29ff7c40a3bf4abb7a5993",
+        "scripts/tracker.py": "7a360f309fd25c5fb6db6d259ab23e1806e0de965f863fcb651a9b41d603bab0"
+      },
+      "recorded_at_utc": "2026-12-13T21:04:03.203759+00:00",
+      "recorded_at_america_new_york": "2026-12-13T16:04:03.203759-05:00",
+      "time_basis": "current_release_package_verified",
+      "time_note": "1.4.0 运行包与九个源码文件逐项核验完成时间",
+      "original_git_commit": null,
+      "original_development_timestamp_known": true,
+      "original_creation_time_unknown": false,
+      "recovery_imported_at_utc": null,
+      "files_verified_against_historical_evidence": false,
+      "files_verified_against_release_source": true
     }
   ]
 }

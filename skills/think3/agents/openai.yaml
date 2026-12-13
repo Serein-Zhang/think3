@@ -1,10 +1,10 @@
 interface:
   display_name: "吾日三省吾身"
-  short_description: "在关键决策前轻量核对，遇到偏差定向纠正，按需展开完整复盘与改进"
+  short_description: "卡住了、跑偏了，或拿不准值不值得继续时，帮你看清下一步"
   icon_small: "./assets/think3.svg"
   icon_large: "./assets/think3.png"
   brand_color: "#143A35"
-  default_prompt: "使用 $think3 复盘当前阶段，依据实际结果找出值得保留、改变或停止的做法，并给出必要的下一步；需要持续跟进时优先沿用项目已有记录。"
+  default_prompt: "$think3 现在最值得重新想一遍的是哪一步？如果照做就行，也直说。"
 
 policy:
   allow_implicit_invocation: true
